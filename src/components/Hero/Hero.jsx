@@ -1,15 +1,15 @@
 import React from "react";
 import "./Hero.css";
-import profile from "../../assets/profile.jpg";
+import profile from "../../assets/photo_2025-11-06_22-31-38.jpg";
 import AnchorLink from "react-anchor-link-smooth-scroll";
-import resume from "../../assets/BetelhemResume1.pdf";
+import resume from "../../assets/Betelhem.melesse-Resume1.pdf";
 const Hero = () => {
   return (
     <div id="hom e" className="hero">
       <img src={profile} alt="" />
       <h1>
         {" "}
-        <span>I'm Betelhem Melesse,</span> fullstack web developer
+        <span>I'm Betelhem Melesse,</span> Frontend web developer
       </h1>
       <p>
         I am fullstack webdeveloper and mobile app developer , and 4th year

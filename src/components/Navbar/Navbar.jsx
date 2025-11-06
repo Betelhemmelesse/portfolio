@@ -1,7 +1,6 @@
 import React, { useRef, useState } from "react";
 import "./Navbar.css";
 import logo from "../../assets/Logo.png";
-import line from "../../assets/line.png";
 import theam from "../../assets/theam.png";
 import AnchorLink from "react-anchor-link-smooth-scroll";
 import menu_open from "../../assets/menu_open.png";
@@ -32,31 +31,41 @@ const Navbar = () => {
           <AnchorLink className="anchor-link" href="#home">
             <p onClick={() => setMenu("home")}>Home</p>
           </AnchorLink>
-          {menu === "home" ? <img src={line} alt="" /> : <></>}
+          <div
+            className={`hover-line ${menu === "home" ? "active" : ""}`}
+          ></div>
         </li>
         <li>
           <AnchorLink className="anchor-link" offset={50} href="#about">
             <p onClick={() => setMenu("about")}>About Me</p>
           </AnchorLink>
-          {menu === "about" ? <img src={line} alt="" /> : <></>}
+          <div
+            className={`hover-line ${menu === "about" ? "active" : ""}`}
+          ></div>
         </li>
         <li>
           <AnchorLink className="anchor-link" offset={50} href="#services">
             <p onClick={() => setMenu("services")}>Service</p>
           </AnchorLink>
-          {menu === "services" ? <img src={line} alt="" /> : <></>}
+          <div
+            className={`hover-line ${menu === "services" ? "active" : ""}`}
+          ></div>
         </li>
         <li>
           <AnchorLink className="anchor-link" offset={50} href="#work">
             <p onClick={() => setMenu("work")}>Project</p>
           </AnchorLink>
-          {menu === "work" ? <img src={line} alt="" /> : <></>}
+          <div
+            className={`hover-line ${menu === "work" ? "active" : ""}`}
+          ></div>
         </li>
         <li>
           <AnchorLink className="anchor-link" offset={50} href="#contact">
             <p onClick={() => setMenu("contact")}>Contact</p>
           </AnchorLink>
-          {menu === "contact" ? <img src={line} alt="" /> : <></>}
+          <div
+            className={`hover-line ${menu === "contact" ? "active" : ""}`}
+          ></div>
         </li>
       </ul>
       <div className="nav-connect">

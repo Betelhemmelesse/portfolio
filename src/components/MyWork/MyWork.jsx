@@ -5,6 +5,12 @@ import mywork_data from "../../assets/mywork_data";
 import arrow from "../../assets/arrow.png";
 
 const MyWork = () => {
+  const handleWorkClick = (link) => {
+    if (link) {
+      window.open(link, "_blank");
+    }
+  };
+
   return (
     <div id="work" className="mywork">
       <div className="mywork-title">
@@ -13,7 +19,15 @@ const MyWork = () => {
       </div>
       <div className="mywork-container">
         {mywork_data.map((work, index) => {
-          return <img key={index} src={work.w_img} />;
+          return (
+            <img
+              key={index}
+              src={work.w_img}
+              onClick={() => handleWorkClick(work.w_link)}
+              className={work.w_link ? "clickable-work" : ""}
+              alt={work.w_name}
+            />
+          );
         })}
       </div>
       <div className="mywork-showmore">

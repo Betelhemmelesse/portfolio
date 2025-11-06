@@ -1,7 +1,7 @@
 import React from "react";
 import "./About.css";
 import theam_pattern from "../../assets/theam.png";
-import profile from "../../assets/profile.jpg";
+import profile from "../../assets/photo_2025-11-06_22-31-38.jpg";
 
 const About = () => {
   return (
@@ -41,8 +41,12 @@ const About = () => {
               <hr style={{ width: "50%" }} />
             </div>
             <div className="about-skill">
-              <p>Flutter</p>
+              <p>React Native</p>
               <hr style={{ width: "50%" }} />
+            </div>
+            <div className="about-skill">
+              <p>Flutter</p>
+              <hr style={{ width: "40%" }} />
             </div>
           </div>
         </div>
